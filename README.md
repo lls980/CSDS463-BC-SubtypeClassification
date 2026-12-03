@@ -1,6 +1,6 @@
 This README contains python file descriptions of its purpose in this project (for at least the FPN-MIL portion):
 
-**prepare_in_breast.py:**
+**prepare_inbreast.py:**
 
 This file converted the ground truth contours of the lesions to bounding boxes, as compatible with the FPN-MIL models. 
 The maximum and minimum points along the vertical and horizontal axes, totaling to four points, were used to draw the boxes.
