@@ -1,4 +1,4 @@
-This README contains python file descriptions of its purpose in this project (for at least the FPN-MIL portion):
+This README contains python file descriptions of its purpose in this project (for at least the FPN-MIL portion).
 For the Breast Cancer Classification portion, please view the SETUP.md file in the Breast Cancer Classification Folder
 
 **prepare_inbreast.py:**
