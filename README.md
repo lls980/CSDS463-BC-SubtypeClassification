@@ -13,7 +13,7 @@ This will output the numerical heatmaps and generate the heatmap overlays.
 
 **roi_eval_save_heatmap.py**
 
-This file is the exact same file from the FPN-MIL authors' GitHub (https://github.com/marianamourao-37/Multi-scale-Attention-based-MIL/blob/main/MIL/roi_eval.py)
+This file is the exact same file as *roi_eval.py* from the FPN-MIL authors' GitHub (https://github.com/marianamourao-37/Multi-scale-Attention-based-MIL/blob/main/MIL/roi_eval.py)
 with the exception of there being an extra chunk of code just calling and saving the numerical heatmap object.
 
 **run_frozen.py**
